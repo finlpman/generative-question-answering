@@ -1,0 +1,6 @@
+torch==2.91+cu130
+transformers==5.50
+datasets==4.84
+nltk==3.94
+tensorboard==2.20
+matplotlib==3.10.8
